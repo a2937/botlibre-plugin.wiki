@@ -5,4 +5,4 @@ The plugin uses four different pieces of information in order to do its job succ
 3. userId: This is the id of your account associated with BotLibre. 
 4. userPassword: This is the password associated with your account on BotLibre.
 
-If the chat bot is private, then your user id and password must be passed as part of the request unfortunately. 
+If the chat bot is private, then your user id and password must be passed as part of the request; otherwise it is not required to fill in that information and best to leave it blank. 
